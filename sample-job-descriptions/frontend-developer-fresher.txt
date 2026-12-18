@@ -1,0 +1,22 @@
+Role: Junior Frontend Developer (Fresher)
+Company: PixelCraft Studio
+Location: Remote
+
+Overview:
+PixelCraft Studio is hiring an entry-level Frontend Developer to help craft fast, accessible SaaS interfaces for early-stage startups. You will translate Figma designs into production-ready React components and integrate with REST and GraphQL APIs.
+
+What You Will Do:
+- Implement pixel-perfect, mobile-first user interfaces using React, Next.js, and Tailwind CSS.
+- Manage client-side state cleanly and optimize Core Web Vitals and bundle performance.
+- Collaborate closely with UI/UX designers and backend developers during daily standups.
+- Write clean, maintainable TypeScript code and perform cross-browser testing.
+
+Requirements:
+- 0-1 years of experience (fresh graduates and self-taught builders welcome with a strong portfolio).
+- Strong foundation in HTML5, CSS3, JavaScript (ES6+), and TypeScript.
+- Hands-on experience with React.js hooks, component architecture, and REST APIs.
+- Familiarity with Git, npm, Chrome DevTools, and Figma.
+- Attention to detail, clear written communication, teamwork, and eagerness for feedback.
+
+Bonus Skills:
+- Knowledge of Firebase Hosting, Vercel, or Jest / React Testing Library.

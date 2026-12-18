@@ -1,0 +1,26 @@
+Role: Software Developer Intern (Summer 2026)
+Company: NimbusCloud Systems
+Location: Bengaluru / Hybrid
+
+About the Role:
+We are looking for curious, self-motivated Computer Science or IT students to join our core engineering team as Software Developer Interns. You will collaborate with senior engineers to design, build, test, and ship scalable web features and backend microservices used by thousands of daily users.
+
+Key Responsibilities:
+- Build responsive frontend components using React.js, TypeScript, and Tailwind CSS.
+- Develop and maintain RESTful APIs using Node.js and Express.js.
+- Design schemas and write optimized queries for PostgreSQL and MongoDB databases.
+- Write unit and integration tests and participate in peer code reviews via Git and GitHub.
+- Containerize services with Docker and assist in deploying applications to Google Cloud Platform (GCP) or Firebase.
+- Debug production issues, monitor API performance, and document technical solutions clearly.
+
+Required Qualifications:
+- Currently pursuing a B.Tech / B.E. / MCA / B.Sc. in Computer Science or related technical field (2026 or 2027 graduates).
+- Solid understanding of Data Structures, Algorithms, and Object-Oriented Programming.
+- Proficiency in at least one programming language such as JavaScript, TypeScript, Python, or Java.
+- Familiarity with HTML5, CSS3, Git version control, and relational or NoSQL databases.
+- Strong problem-solving abilities, effective communication skills, and willingness to learn in a collaborative team environment.
+
+Preferred (Nice to Have):
+- Experience building full-stack personal or hackathon projects with React and Node.js.
+- Exposure to cloud platforms (Google Cloud, Firebase, or AWS) and CI/CD pipelines.
+- Good time management and critical thinking skills when working on ambiguous problems.

@@ -1,0 +1,19 @@
+Role: Data Analyst Intern
+Company: FinPulse Analytics
+Location: Hyderabad / Hybrid
+
+Job Summary:
+Join FinPulse Analytics as a Data Analyst Intern to turn raw transactional and user behavior datasets into actionable business insights. You will work directly with Product Managers and Data Engineers to build KPI dashboards and predictive reporting pipelines.
+
+Responsibilities:
+- Extract, clean, and transform large datasets using SQL and Python (Pandas, NumPy).
+- Build interactive executive dashboards in Power BI or Looker Studio.
+- Conduct exploratory data analysis (EDA) to identify churn drivers and product trends.
+- Present findings concisely to non-technical stakeholders with clear visual storytelling.
+
+Qualifications & Skills:
+- Final-year undergraduate or postgraduate student in Data Science, Statistics, Engineering, or Economics.
+- Strong SQL querying skills (joins, CTEs, window functions) and Python scripting ability.
+- Familiarity with Excel/Google Sheets, PostgreSQL or BigQuery, and Git.
+- Analytical mindset, critical thinking, time management, and strong presentation & communication skills.
+- Exposure to Google Cloud BigQuery or Tableau is a plus.

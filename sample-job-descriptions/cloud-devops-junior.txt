@@ -1,0 +1,19 @@
+Role: Junior Cloud & DevOps Engineer
+Company: SkyScale Technologies
+Location: Pune / Onsite
+
+About the Opportunity:
+We are seeking a Junior Cloud & DevOps Engineer to help automate infrastructure provisioning, improve CI/CD deployment reliability, and monitor containerized cloud workloads.
+
+Responsibilities:
+- Maintain CI/CD pipelines using GitHub Actions and automate build/test workflows.
+- Containerize microservices using Docker and assist in managing Kubernetes clusters.
+- Provision and manage cloud resources on Google Cloud Platform (GCP) and AWS using Terraform.
+- Monitor system health, logs, and latency alerts using Prometheus and Grafana.
+- Write Bash and Python automation scripts to eliminate repetitive operational tasks.
+
+Requirements:
+- Bachelor's degree in Computer Science, Information Technology, or equivalent hands-on cloud certifications.
+- Solid Linux command-line skills, networking fundamentals (DNS, HTTP, SSL/TLS), and Git proficiency.
+- Understanding of Python or Bash scripting and Docker containers.
+- Calm under pressure, strong troubleshooting & problem-solving mindset, teamwork, and clear incident documentation.
